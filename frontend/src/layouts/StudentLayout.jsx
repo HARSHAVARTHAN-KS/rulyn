@@ -412,7 +412,7 @@ export default function StudentLayout({ children }) {
                             </div>
                             <span className={cn(
                                 "text-[10px] font-medium mt-1 transition-all",
-                                isActive ? "opacity-100 translate-y-0" : "opacity-0 -translate-y-2 hidden"
+                                isActive ? "opacity-100 translate-y-0" : "opacity-1 -translate-y-2 hidden"
                             )}>{item.label}</span>
                         </Link>
                     );
